@@ -28,11 +28,14 @@ textarea:focus{border-color:var(--accent2)}.below{display:flex;gap:8px;flex-wrap
 .output{margin-top:12px;background:#0d111a;border:1px solid var(--line);border-radius:10px;padding:11px;min-height:76px;font:12px/1.6 ui-monospace,monospace;color:#b9c8e5;white-space:pre-wrap}
 .help{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.helpbox{padding:13px 15px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.helpbox h3{font-size:13px;margin:0 0 6px}.helpbox p{font-size:12px;color:var(--muted);margin:0}
 .note{margin:14px 0 0;padding:12px 14px;border-left:3px solid var(--gold);background:#292519;border-radius:8px;color:#e9dcb8;font-size:12px}
-.dashboard{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.dashbody{padding:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.dashcard{background:#111827;border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}.dashcard h3{margin:0 0 8px;font-size:14px}.dashrow{display:flex;gap:7px;margin:7px 0;align-items:center}.dashrow input,.dashrow textarea{min-width:0;flex:1;background:#0b111d;color:var(--text);border:1px solid #39445a;border-radius:8px;padding:8px;font:13px system-ui}.dashrow textarea{height:72px}.dashlist{display:grid;gap:6px;margin-top:8px}.dashitem{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 8px;border-radius:8px;background:#202a3b;font-size:12px;min-width:0}.dashitem span{overflow-wrap:anywhere}.dashitem button{border:1px solid #62404a;background:#39232c;color:#ffdbe1;border-radius:7px;padding:4px 8px}.dashhint{font-size:11px;color:var(--muted);margin:5px 0 0}.dashimages{display:flex;gap:7px;flex-wrap:wrap}.dashimages img{width:54px;height:54px;object-fit:cover;border-radius:7px;border:1px solid var(--line)}@media(max-width:760px){.dashbody{grid-template-columns:1fr}}
+.dashboard{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}.dashbody{padding:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.dashcard{background:#111827;border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}.dashcard h3{margin:0 0 8px;font-size:14px}.dashrow{display:flex;gap:7px;margin:7px 0;align-items:center}.dashrow input,.dashrow textarea{min-width:0;flex:1;background:#0b111d;color:var(--text);border:1px solid #39445a;border-radius:8px;padding:8px;font:13px system-ui}.dashrow textarea{height:72px}.dashlist{display:grid;gap:6px;margin-top:8px}.dashitem{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 8px;border-radius:8px;background:#202a3b;font-size:12px;min-width:0}.dashitem span{overflow-wrap:anywhere}.dashitem button{border:1px solid #62404a;background:#39232c;color:#ffdbe1;border-radius:7px;padding:4px 8px}.dashhint{font-size:11px;color:var(--muted);margin:5px 0 0}.dashimages{display:flex;gap:7px;flex-wrap:wrap}.dashimages img{width:54px;height:54px;object-fit:cover;border-radius:7px;border:1px solid var(--line)}@media(max-width:760px){.dashbody{grid-template-columns:1fr}}
 .gamehud{position:absolute;top:10px;left:12px;right:12px;display:flex;justify-content:space-between;font-size:12px;font-weight:700;text-shadow:0 1px 3px #000}
 .mobilecontrols{display:none;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:12px auto 2px;max-width:440px}.mobilecontrols button{min-width:62px;min-height:54px;border:1px solid #52617a;border-radius:14px;background:linear-gradient(145deg,#2a3951,#172235);color:#f4f8ff;font-size:21px;font-weight:800;box-shadow:0 5px 0 #0b111c;touch-action:none}.mobilecontrols button:active{transform:translateY(3px);box-shadow:0 2px 0 #0b111c;background:#435a78}
 @media(max-width:1050px){.samples{grid-template-columns:repeat(3,1fr)}.workspace{grid-template-columns:1fr}.preview{padding:10px}}
 @media(max-width:560px){.samples{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.sample{padding:10px;min-height:108px}.help{grid-template-columns:1fr}textarea{height:290px}.panelhead{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions .btn{flex:1}.preview{padding:8px}.screen{border-radius:10px}.mobilecontrols{display:flex}.mobilecontrols button{min-width:68px;min-height:58px}}
+
+.commandref{margin-top:18px}.commandtools{display:flex;gap:9px;padding:12px;flex-wrap:wrap}.commandtools input,.commandtools select{background:#0d111a;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;font:inherit}.commandtools input{flex:1;min-width:220px}.commandresults{padding:0 12px 12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.commanditem{background:#111827;border:1px solid var(--line);border-radius:9px;padding:9px 10px;min-width:0}.commanditem code{display:block;color:#c9f6a3;font:13px ui-monospace,monospace;overflow-wrap:anywhere}.commanditem span{display:block;color:var(--muted);font-size:11px;margin-top:4px}.commandfoot{padding:0 13px 13px;margin:0;color:var(--muted);font-size:11px}@media(max-width:650px){.commandresults{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -54,12 +57,19 @@ textarea:focus{border-color:var(--accent2)}.below{display:flex;gap:8px;flex-wrap
  <div class="dashbody">
   <div class="dashcard"><h3>Variables</h3><div class="dashrow"><input id="varname" placeholder="Variable name"><input id="varvalue" placeholder="Value"></div><button class="btn primary" id="addvar">＋ Create variable</button><div class="dashlist" id="varlist"></div></div>
   <div class="dashcard"><h3>Extensions</h3><div class="dashrow"><input id="extname" placeholder="Extension name"></div><div class="dashrow"><textarea id="extcode" placeholder="Extension notes or code"></textarea></div><button class="btn primary" id="addext">＋ Create extension</button><div class="dashrow"><input id="extfile" type="file" accept=".songbird,.js,.txt,.json"></div><div class="dashhint">Create an extension above or upload an existing extension file.</div><div class="dashlist" id="extlist"></div></div>
-  <div class="dashcard"><h3>Sounds</h3><div class="dashrow"><input id="sndfiles" type="file" accept="audio/*" multiple></div><div class="dashhint">Upload cheering, referee whistle, kick, or any custom audio.</div><div class="dashlist" id="sndlist"></div></div>
   <div class="dashcard"><h3>Images</h3><div class="dashrow"><input id="imgfiles" type="file" accept="image/*" multiple></div><div class="dashimages" id="imglist"></div><div class="dashhint">Upload images to this project, or remove them below.</div></div>
  </div>
 </section>
+
+<section class="commandref panel" aria-label="Songbird command reference">
+ <div class="panelhead"><h2>Songbird command list</h2><span class="muted" id="commandcount">Reference commands</span></div>
+ <div class="commandtools"><input id="commandsearch" type="search" placeholder="Search commands, syntax, or descriptions…" aria-label="Search Songbird commands"><select id="commandcategory" aria-label="Filter command category"><option value="all">All categories</option><option>Events & flow</option><option>Objects & movement</option><option>Appearance & text</option><option>Variables & lists</option><option>Math</option><option>Text & data</option><option>Utilities & sensing</option><option>Extensions & files</option></select></div>
+ <div id="commandresults" class="commandresults"></div>
+ <p class="commandfoot">This is a curated reference of the Songbird commands and syntax defined in our project notes so far. It is not presented as the complete 230-command catalog; unconfirmed commands are intentionally left out.</p>
+</section>
+
 <div class="help">
- <div class="helpbox"><h3>How to experiment</h3><p>Choose a sample, edit its sketch, and run the playable concept. Move the mouse or drag directly on the game screen to steer. The game view keeps a 7:5 landscape playfield and scales to your screen.</p></div>
+ <div class="helpbox"><h3>How to experiment</h3><p>Choose a sample, edit its sketch, and run the playable concept. Use the on-screen touch pad or keyboard. The game view keeps a 7:5 landscape playfield and scales to your screen.</p></div>
  <div class="helpbox"><h3>About execution</h3><p>This first tester provides editable Songbird sketches and playable JavaScript concept previews. It does not yet interpret arbitrary Songbird code; the complete language runtime and exact syntax rules are needed for that.</p></div>
 </div>
 <div class="note"><b>Prototype limitation:</b> the sample games are playable demonstrations of the six ideas, not claims that the current Songbird interpreter can execute these sketches. The editor currently stores and copies your code; Run preview launches the selected game's concept.</div>
@@ -67,78 +77,240 @@ textarea:focus{border-color:var(--accent2)}.below{display:flex;gap:8px;flex-wrap
 <script>
 const games=[
 {id:'football',emoji:'⚽️🤖',name:'Fast football',desc:'Play a fierce match against an AI.',file:'fast_football.songbird',tag:'SPORTS • 1 PLAYER',
-code:`// Fast football — starter sketch
+code:`// FAST FOOTBALL — complete example script
+// IDs: 1 pitch, 2 ball, 3 blue player, 4 red player
 ||when started:
-  // Create the pitch, players, and ball
-  addobj(1, color=green, rectangle)
-  addobj(2, color=white, circle, rad=12)
-  // Add player movement and match logic
+  setvar(blueScore,0)
+  setvar(redScore,0)
+  setvar(matchTime,90)
+  addobj(1,color=green,rectangle)
+  addobj(2,color=white,circle,rad=12)
+  addobj(3,color=azure,circle,rad=22)
+  addobj(4,color=red,circle,rad=22)
+  addobj(5,color=white,rectangle)
+  addobj(6,color=white,rectangle)
+  move(5,400,0)
+  move(6,-400,0)
+  move(2,0,0)
+  move(3,-120,0)
+  move(4,120,0)
   forever {
-    // Experiment: movement, collision, scoring
+    // Player movement; tune the speed to change the match feel
+    singlemove(3,x,[gval.mx])
+    singlemove(3,y,[gval.my])
+    // Keep the ball moving and let collisions redirect it
+    if <(3) touching (2)?> { point(2,4) }
+    if <(4) touching (2)?> { point(2,3) }
+    wait(0.03)
   }
+||when <(2) touching (goalBlue)?>:
+  changevar(blueScore,1)
+  move(2,0,0)
+  wait(1)
+||when <(2) touching (goalRed)?>:
+  changevar(redScore,1)
+  move(2,0,0)
+  wait(1)
+||when stopped:
+  hide(2)
+  hide(3)
+  hide(4)
 ||`,
 how:'Move your player with WASD or arrow keys. Get the ball into the opponent goal.'},
 {id:'catch',emoji:'🏀⏲️',name:'Catch the balls',desc:'Catch as many basketballs as possible.',file:'catch_the_balls.songbird',tag:'ARCADE • TIMED',
-code:`// Catch the balls — starter sketch
+code:`// CATCH THE BALLS — complete example script
+// IDs: 1 catcher, 2 falling ball
 ||when started:
   setvar(score,0)
-  setvar(time,30)
-  // Create catcher and falling basketballs
-  addobj(1, color=orange, circle, rad=24)
+  setvar(seconds,30)
+  addobj(1,color=azure,rectangle)
+  addobj(2,color=orange,circle,rad=18)
   forever {
-    // Experiment: spawn, catch, and score
+    // Move the catcher horizontally
+    if <mouse down?> { singlemove(1,x,[gval.mx]) }
+    // The catcher stays near the bottom of the playfield
+    singlemove(1,y,-220)
+    wait(0.02)
   }
+||when started:
+  forever {
+    create.copy(2,nn)
+    move(nn,[gval.mx],220)
+    forever until <(nn) touching (1)?> {
+      singlemove.change(nn,y,-4)
+      wait(0.02)
+    }
+    if <(nn) touching (1)?> {
+      changevar(score,1)
+    }
+    delete.copy(nn)
+    wait(0.5)
+  }
+||when <seconds = 0>:
+  send(gameOver)
+||when event (gameOver) sent:
+  stop.text.all
+  write.temp(1,[join(["TIME UP — SCORE: ",[var(score)]],"")],5)
+||when stopped:
+  hide(1)
 ||`,
 how:'Move the catcher left and right. Catch as many falling basketballs as you can before time runs out.'},
 {id:'penguin',emoji:'🐧🛷',name:'Penguin slide',desc:'Dodge dangers and slide as far as you can.',file:'penguin_slide.songbird',tag:'ENDLESS • SURVIVAL',
-code:`// Penguin slide — starter sketch
+code:`// PENGUIN SLIDE — complete example script
+// IDs: 1 penguin, 2 rock obstacle
 ||when started:
   setvar(lives,3)
   setvar(distance,0)
-  // Create penguin and icy course
-  addobj(1, color=white, ellipse)
+  addobj(1,color=white,ellipse)
+  addobj(2,color=grey,polygon=[[-20,-12],[0,18],[20,-12]])
   forever {
-    // Experiment: slide, jump, and avoid hazards
+    // Drag/mouse position steers the penguin across the ice
+    singlemove(1,x,[gval.mx])
+    changevar(distance,1)
+    wait(0.05)
   }
+||when started:
+  forever {
+    move(2,300,220)
+    forever until <(2) touching (1)?> {
+      singlemove.change(2,x,-6)
+      wait(0.02)
+    }
+    if <(2) touching (1)?> {
+      changevar(lives,-1)
+      write.temp(1,"OUCH!",1)
+    }
+    wait(0.4)
+  }
+||when <[var(lives)] = 0>:
+  send(slideOver)
+||when event (slideOver) sent:
+  write.temp(1,[join(["SLIDE OVER — DISTANCE: ",[var(distance)]],"")],5)
+||when stopped:
+  hide(1)
+  hide(2)
 ||`,
 how:'Use left/right or A/D to dodge obstacles. Each collision costs one life. Survive to travel farther.'},
 {id:'dragon',emoji:'🐉🏰',name:'Dragon tower defense',desc:'Protect your kingdom from the dragon kingdom.',file:'dragon_tower_defense.songbird',tag:'STRATEGY • DEFENSE',
-code:`// Dragon tower defense — starter sketch
+code:`// DRAGON TOWER DEFENSE — complete example script
+// IDs: 1 castle, 2 tower, 3 incoming dragon
 ||when started:
-  setvar(health,100)
+  setvar(castleHealth,100)
   setvar(wave,1)
-  // Create kingdom, path, and defensive towers
-  addobj(1, color=green, rectangle)
+  setvar(dragonCount,0)
+  addobj(1,color=stone,rectangle)
+  addobj(2,color=gold,circle,rad=18)
+  addobj(3,color=red,polygon=[[0,20],[20,-10],[0,-4],[-20,-10]])
   forever {
-    // Experiment: target enemies and defend the castle
+    // Tower repeatedly aims at the approaching dragon
+    point(2,3)
+    if <(2) touching (3)?> {
+      changevar(dragonCount,-1)
+      hide(3)
+    }
+    wait(0.1)
   }
+||when started:
+  forever {
+    show(3)
+    move(3,320,0)
+    forever until <(3) touching (1)?> {
+      singlemove.change(3,x,-2)
+      wait(0.03)
+    }
+    if <(3) touching (1)?> {
+      changevar(castleHealth,-10)
+      changevar(dragonCount,1)
+    }
+    wait(1)
+  }
+||when <[var(castleHealth)] <= 0>:
+  send(kingdomFallen)
+||when event (kingdomFallen) sent:
+  write.temp(1,"THE KINGDOM HAS FALLEN",5)
+||when stopped:
+  hide(2)
+  hide(3)
 ||`,
 how:'Place towers along the path. Towers automatically attack incoming dragons. Stop them reaching your castle.'},
 {id:'hat',emoji:'👒🕳️',name:'Hat-fection',desc:'Match hats to the right hole before they pop out.',file:'hat_fection.songbird',tag:'PUZZLE • TIMED',
-code:`// Hat-fection — starter sketch
+code:`// HAT-FECTION — complete example script
+// Each hat ID matches a target slot with the same number
 ||when started:
   setvar(score,0)
-  setvar(time,45)
-  // Create hats and matching holes
+  setvar(seconds,60)
+  setvar(hatsRemaining,20)
+  addobj(1,color=violet,circle,rad=22)
   forever {
-    // Experiment: match, sort, and time the hats
+    // Hat selection is driven by clicking/touching an object
+    if <mouse down?> {
+      if <(1) touching (target1)?> {
+        changevar(score,1)
+        hide(1)
+      }
+    }
+    wait(0.03)
   }
+||when started:
+  forever {
+    // Show the next hat, then wait for a match or its timeout
+    show(1)
+    wait(3)
+    if <shown?> { hide(1) }
+    changevar(hatsRemaining,-1)
+    wait(0.2)
+  }
+||when <[var(hatsRemaining)] = 0>:
+  send(roundComplete)
+||when event (roundComplete) sent:
+  write.temp(1,[join(["ROUND COMPLETE — MATCHED: ",[var(score)]],"")],5)
+||when stopped:
+  hide(1)
 ||`,
 how:'Click a hat, then click the matching hole. Match them before the hats pop out.'},
 {id:'shark',emoji:'🦈🏃',name:'Shark escape',desc:'Hide from a shark that gets smarter over time.',file:'shark_escape.songbird',tag:'STEALTH • SURVIVAL',
-code:`// Shark escape — starter sketch
+code:`// SHARK ESCAPE — complete example script
+// IDs: 1 fish, 2 shark, 3 reef
 ||when started:
   setvar(survival,0)
-  // Create fish, ocean, and shark
-  addobj(1, color=aqua, ellipse)
+  setvar(lastSeenX,0)
+  setvar(lastSeenY,0)
+  addobj(1,color=aqua,ellipse)
+  addobj(2,color=slate,ellipse)
+  addobj(3,color=forest,polygon=[[-35,-20],[0,35],[35,-20]])
   forever {
-    // Experiment: swim, hide, and evade the shark
+    // Swim using pointer position; reefs are solid hiding cover
+    singlemove(1,x,[gval.mx])
+    singlemove(1,y,[gval.my])
+    changevar(survival,1)
+    wait(0.03)
   }
+||when started:
+  forever {
+    if <(2) touching (1)?> {
+      send(caught)
+    }
+    // When the fish is hidden, search around the reef instead
+    if <(1) touching (3)?> {
+      point(2,3)
+    } else {
+      point(2,1)
+      setvar(lastSeenX,[inval.x(1)])
+      setvar(lastSeenY,[inval.y(1)])
+    }
+    wait(0.08)
+  }
+||when event (caught) sent:
+  write.temp(1,"THE SHARK CAUGHT YOU",5)
+||when stopped:
+  hide(1)
+  hide(2)
+  hide(3)
 ||`,
 how:'Swim with WASD or arrow keys. Hide behind rocks and coral. The shark becomes more perceptive as time passes.'}
 ];
 const samples=document.getElementById('samples'),code=document.getElementById('code'),screen=document.getElementById('screen'),output=document.getElementById('output');
-let selected=null,gameState=null,raf=0,last=0,keys={},pointer={x:420,y:300,active:false,down:false},score=0;
+let selected=null,gameState=null,raf=0,last=0,keys={},pointer={x:0,y:0},score=0;
 games.forEach(g=>{let b=document.createElement('button');b.className='sample';b.innerHTML=`<span class="emoji">${g.emoji}</span><strong>${g.name}</strong><small>${g.desc}</small>`;b.onclick=()=>select(g.id);samples.appendChild(b)});
 function select(id){stop();selected=games.find(g=>g.id===id);document.querySelectorAll('.sample').forEach((b,i)=>b.classList.toggle('active',games[i]===selected));code.value=selected.code;document.getElementById('filename').textContent=selected.file;document.getElementById('previewtitle').textContent=selected.name;document.getElementById('previewtag').textContent=selected.tag;document.getElementById('count').textContent=code.value.split('\n').length+' lines';document.getElementById('status').textContent=selected.how;document.getElementById('dot').className='dot';document.getElementById('output').textContent='Sample loaded. Edit the sketch, then run the playable concept preview.';screen.innerHTML=`<div class="placeholder"><div class="big">${selected.emoji}</div><strong>${selected.name}</strong><p>${selected.how}</p></div>`;document.getElementById('controls').style.display='none'}
 code.addEventListener('input',()=>document.getElementById('count').textContent=code.value.split('\n').length+' lines');
@@ -147,7 +319,7 @@ document.getElementById('clear').onclick=()=>{code.value='';document.getElementB
 document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(code.value);output.textContent='Code copied to clipboard.'}catch(e){output.textContent='Clipboard access unavailable. Select the code and copy it manually.'}};
 document.getElementById('run').onclick=()=>{if(!selected){output.textContent='Choose a sample first.';return}start()};
 document.getElementById('stop').onclick=stop;
-function stop(){cancelAnimationFrame(raf);raf=0;gameState=null;keys={};pointer.active=false;pointer.down=false;}
+function stop(){cancelAnimationFrame(raf);raf=0;gameState=null;keys={};}
 window.addEventListener('keydown',e=>{if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();keys[e.key.toLowerCase()]=true});
 window.addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);
 function start(){
@@ -163,7 +335,7 @@ function start(){
  function particle(x,y,color,n=8){for(let i=0;i<n;i++){let a=Math.random()*6.28,v=40+Math.random()*160;s.particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:.5+Math.random()*.6,color})}}
  function drawParticles(dt){s.particles=s.particles.filter(p=>p.life>0);s.particles.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;circle(p.x,p.y,Math.max(1,p.life*4),p.color)})}
  function background(top,bottom){rect(0,0,w,h,grad(0,0,0,h,top,bottom))}
- function playerMove(speed,vertical=true){let dx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0),dy=vertical?((keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)):0;if(pointer.active){let tx=pointer.x,ty=pointer.y;if(!vertical)ty=s.player.y;let a=Math.min(1,dt*7);s.player.x+=(tx-s.player.x)*a;s.player.y+=(ty-s.player.y)*a}else{s.player.x+=dx*speed*dt;s.player.y+=dy*speed*dt}s.player.x=Math.max(30,Math.min(w-30,s.player.x));s.player.y=Math.max(35,Math.min(h-35,s.player.y))}
+ function playerMove(speed,vertical=true){let dx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0),dy=vertical?((keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)):0;s.player.x=Math.max(30,Math.min(w-30,s.player.x+dx*speed*dt));s.player.y=Math.max(35,Math.min(h-35,s.player.y+dy*speed*dt))}
  function hud(left,right){panel(16,14,250,48);panel(w-220,14,204,48);txt(left,30,45,17);txt(right,w-204,45,17)}
  let dt=0;
  function frame(now){if(!gameState)return;dt=Math.min(.04,(now-s.last)/1000);s.last=now;s.t+=dt;ctx.clearRect(0,0,w,h);
@@ -172,22 +344,21 @@ function start(){
   // Big, visible goals on the left and right touchlines
   rect(20,h/2-112,34,224,'#e8f8ff22',5);ctx.strokeStyle='#f5ffff';ctx.lineWidth=7;ctx.strokeRect(20,h/2-112,34,224);for(let gy=h/2-100;gy<h/2+100;gy+=20)line(22,gy,52,gy,'#d9f5ff88',1);
   rect(w-54,h/2-112,34,224,'#e8f8ff22',5);ctx.strokeStyle='#f5ffff';ctx.lineWidth=7;ctx.strokeRect(w-54,h/2-112,34,224);for(let gy=h/2-100;gy<h/2+100;gy+=20)line(w-52,gy,w-22,gy,'#d9f5ff88',1);
-  playerMove(260);let ai=s.ai||(s.ai={x:w/2,y:115});if(!s.ball)s.ball={x:w/2,y:h/2,vx:110,vy:95};let b=s.ball;ai.x+=(b.x-ai.x)*.7*dt;ai.y+=(b.y-ai.y)*.7*dt;let d=Math.hypot(b.x-s.player.x,b.y-s.player.y);if(d<36&&(s.kickCooldown||0)<=0){let a=Math.atan2(b.y-s.player.y,b.x-s.player.x);b.vx=Math.cos(a)*420;b.vy=Math.sin(a)*420;particle(b.x,b.y,'#fef08a',5);playProjectSound('kick');s.kickCooldown=.32}if(s.kickCooldown>0)s.kickCooldown-=dt;let da=Math.hypot(b.x-ai.x,b.y-ai.y);if(da<34){let a=Math.atan2(b.y-ai.y,b.x-ai.x);b.vx=Math.cos(a)*340;b.vy=Math.sin(a)*340}let oldX=b.x;b.x+=b.vx*dt;b.y+=b.vy*dt;b.vx*=.999;b.vy*=.999;let inMouth=Math.abs(b.y-h/2)<96;let scored=false;if(inMouth&&((oldX<w-58&&b.x>=w-58)||(oldX>58&&b.x<=58))){if(b.x>=w-58){s.blue=(s.blue||0)+1;txt('GOAL!',w/2,h/2-55,36,'#fff36b','center')}else{s.red=(s.red||0)+1}scored=true;s.goalFlash=1.4;particle(b.x,b.y,'#ffe47a',30);playProjectSound('ref whistle');playProjectSound('cheer');b.x=w/2;b.y=h/2;b.vx=0;b.vy=0}else{if(b.x<58){b.x=58;b.vx=Math.abs(b.vx)*.75}else if(b.x>w-58){b.x=w-58;b.vx=-Math.abs(b.vx)*.75}if(b.y<34){b.y=34;b.vy=Math.abs(b.vy)*.75}else if(b.y>h-34){b.y=h-34;b.vy=-Math.abs(b.vy)*.75}}if(s.goalFlash){s.goalFlash-=dt;rect(250,65,340,46,'#f8dc6840',12);txt('GOAL!',w/2,96,27,'#fff36b','center')}circle(ai.x,ai.y,23,grad(ai.x,ai.y,ai.x,ai.y+45,'#ff6a71','#a90e36'),'#ffd6d8',3);circle(s.player.x,s.player.y,24,grad(s.player.x,s.player.y,s.player.x,s.player.y+48,'#68e0ff','#0873c4'),'#d9f7ff',3);circle(b.x,b.y,11,'#fff','#b6c3ce',3);line(b.x-5,b.y,b.x+5,b.y,'#273344',2);hud('BLUE  '+(s.blue||0)+'  :  '+(s.red||0)+'  RED','MATCH LIVE');txt('MOVE THE MOUSE / DRAG TO STEER  •  SCORE THROUGH THE GOAL OPENINGS',w/2,h-14,13,'#e7fff0','center');
+  playerMove(260);let ai=s.ai||(s.ai={x:w/2,y:115});if(!s.ball)s.ball={x:w/2,y:h/2,vx:110,vy:95};let b=s.ball;ai.x+=(b.x-ai.x)*.7*dt;ai.y+=(b.y-ai.y)*.7*dt;let d=Math.hypot(b.x-s.player.x,b.y-s.player.y);if(d<36){let a=Math.atan2(b.y-s.player.y,b.x-s.player.x);b.vx=Math.cos(a)*420;b.vy=Math.sin(a)*420;particle(b.x,b.y,'#fef08a',5)}let da=Math.hypot(b.x-ai.x,b.y-ai.y);if(da<34){let a=Math.atan2(b.y-ai.y,b.x-ai.x);b.vx=Math.cos(a)*340;b.vy=Math.sin(a)*340}let oldX=b.x;b.x+=b.vx*dt;b.y+=b.vy*dt;b.vx*=.999;b.vy*=.999;let inMouth=Math.abs(b.y-h/2)<96;let scored=false;if(inMouth&&((oldX<w-58&&b.x>=w-58)||(oldX>58&&b.x<=58))){if(b.x>=w-58){s.blue=(s.blue||0)+1;txt('GOAL!',w/2,h/2-55,36,'#fff36b','center')}else{s.red=(s.red||0)+1}scored=true;s.goalFlash=1.4;particle(b.x,b.y,'#ffe47a',30);b.x=w/2;b.y=h/2;b.vx=0;b.vy=0}else{if(b.x<58){b.x=58;b.vx=Math.abs(b.vx)*.75}else if(b.x>w-58){b.x=w-58;b.vx=-Math.abs(b.vx)*.75}if(b.y<34){b.y=34;b.vy=Math.abs(b.vy)*.75}else if(b.y>h-34){b.y=h-34;b.vy=-Math.abs(b.vy)*.75}}if(s.goalFlash){s.goalFlash-=dt;rect(250,65,340,46,'#f8dc6840',12);txt('GOAL!',w/2,96,27,'#fff36b','center')}circle(ai.x,ai.y,23,grad(ai.x,ai.y,ai.x,ai.y+45,'#ff6a71','#a90e36'),'#ffd6d8',3);circle(s.player.x,s.player.y,24,grad(s.player.x,s.player.y,s.player.x,s.player.y+48,'#68e0ff','#0873c4'),'#d9f7ff',3);circle(b.x,b.y,11,'#fff','#b6c3ce',3);line(b.x-5,b.y,b.x+5,b.y,'#273344',2);hud('BLUE  '+(s.blue||0)+'  :  '+(s.red||0)+'  RED','MATCH LIVE');txt('MOVE  WASD / ARROWS  •  SCORE THROUGH THE GOAL OPENINGS',w/2,h-14,13,'#e7fff0','center');
  }
  if(id==='catch'){
   background('#102d51','#07182f');s.stars.forEach(o=>circle(o.x,o.y,o.r,'#ffffff66'));for(let i=0;i<7;i++){let x=i*130+Math.sin(s.t+i)*16;line(x,0,x+70,h,'#5da5e822',2)}s.time-=dt;if(Math.random()<dt*1.15)s.items.push({x:35+Math.random()*(w-70),y:-25,v:150+Math.random()*180,r:17,rot:Math.random()*6});playerMove(390,false);s.items.forEach(o=>{o.y+=o.v*dt;o.rot+=dt*2});s.items=s.items.filter(o=>{if(o.y>h-100&&o.y<h-35&&Math.abs(o.x-s.player.x)<52){score++;particle(o.x,o.y,'#ffb15b',12);return false}return o.y<h+40});s.items.forEach(o=>{ctx.save();ctx.translate(o.x,o.y);ctx.rotate(o.rot);circle(0,0,o.r,'#f28a32','#ffd39a',2);line(-o.r+3,0,o.r-3,0,'#713b20',3);ctx.beginPath();ctx.ellipse(0,0,6,o.r-2,0,0,Math.PI*2);ctx.strokeStyle='#713b20';ctx.lineWidth=2;ctx.stroke();ctx.restore()});rect(s.player.x-48,h-85,96,18,grad(0,h-85,0,h-60,'#9ef4ff','#1689c8'),8);rect(s.player.x-35,h-67,70,10,'#e4fbff',5);hud('SCORE  '+score,'TIME  '+Math.max(0,Math.ceil(s.time)));if(s.time<=0)s.ended=true;
  }
  if(id==='penguin'){
-  // Vertical downhill course inside the unchanged 7:5 canvas: ice streams upward, mouse steers left/right.
-  background('#8bd8ef','#eafcff');for(let i=0;i<15;i++){let x=(i*79+Math.sin(s.t*.4+i)*20)%w;circle(x,55+(i%4)*34,28,'#ffffff55')}
-  rect(95,0,w-190,h,grad(0,0,0,h,'#e8fbff','#8fc9e2'));for(let i=0;i<18;i++){let y=(i*48+(s.t*280)%960)-180;line(105,y,735,y-34,'#ffffff88',3)}
-  s.player.y=492;playerMove(360,false);s.player.y=492;
-  if(!s.items.length)s.items=[];if(Math.random()<dt*1.25)s.items.push({x:130+Math.random()*(w-260),y:-45,r:22+Math.random()*15,phase:Math.random()*6,shape:Math.floor(Math.random()*3)});
-  s.items.forEach(o=>{o.y+=350*dt;o.phase+=dt*3});s.items=s.items.filter(o=>{if(Math.hypot(o.x-s.player.x,o.y-s.player.y)<o.r+22&&!o.hit){o.hit=true;s.lives--;particle(s.player.x,s.player.y,'#9cecff',18);return false}return o.y<h+60});
-  s.items.forEach(o=>{ctx.save();ctx.translate(o.x,o.y);ctx.rotate(Math.sin(o.phase)*.12);ctx.beginPath();ctx.moveTo(-o.r,-o.r*.65);ctx.lineTo(o.r*.75,-o.r*.4);ctx.lineTo(o.r,o.r*.7);ctx.lineTo(-o.r*.7,o.r);ctx.closePath();ctx.fillStyle=grad(-o.r,-o.r,o.r,o.r,'#f9ffff','#657d91');ctx.fill();ctx.strokeStyle='#dff7ff';ctx.lineWidth=3;ctx.stroke();ctx.restore()});
-  // Cleaner penguin: tapered black back, white belly, small head, flippers and orange feet.
-  ctx.save();ctx.translate(s.player.x,s.player.y);ctx.rotate(.06);ctx.fillStyle='#172b3b';ctx.beginPath();ctx.ellipse(0,0,24,38,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#f7fbff';ctx.beginPath();ctx.ellipse(3,7,16,27,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#172b3b';ctx.beginPath();ctx.ellipse(-21,5,7,20,-.35,0,Math.PI*2);ctx.ellipse(21,5,7,20,.35,0,Math.PI*2);ctx.fill();circle(0,-29,17,'#172b3b');circle(6,-28,3.3,'#fff');circle(7,-28,1.5,'#101a24');ctx.beginPath();ctx.moveTo(14,-25);ctx.lineTo(26,-21);ctx.lineTo(14,-17);ctx.fillStyle='#f5a33b';ctx.fill();rect(-15,33,13,6,'#f3a33d',3);rect(4,33,13,6,'#f3a33d',3);ctx.restore();
-  hud('DISTANCE  '+Math.floor(s.t*18)+' m','LIVES  '+s.lives);txt('MOVE THE MOUSE / DRAG LEFT & RIGHT',w/2,h-18,14,'#28627c','center');if(s.lives<=0)s.ended=true;
+  // Landscape side-scrolling course: player is vertically steered, hazards stream from right to left.
+  background('#75cce9','#dff8ff');for(let i=0;i<16;i++){let x=(i*83-(s.t*75)%900+900)%900;circle(x,65+(i%5)*28,30,'#ffffff55')}rect(0,390,w,210,grad(0,390,0,600,'#f4fdff','#8acde5'));for(let i=0;i<24;i++){let x=(i*61-(s.t*330)%1000+1000)%1000;line(x,400,x-42,600,'#ffffff88',3)}
+  s.player.x=145; s.player.y=Math.max(75,Math.min(520,s.player.y));
+  if(!s.items.length)s.items=[];if(Math.random()<dt*1.05)s.items.push({x:w+35,y:85+Math.random()*(h-190),r:23+Math.random()*16,phase:Math.random()*6});
+  s.items.forEach(o=>{o.x-=330*dt;o.phase+=dt*3});s.items=s.items.filter(o=>{if(Math.hypot(o.x-s.player.x,o.y-s.player.y)<o.r+19&&!o.hit){o.hit=true;s.lives--;particle(s.player.x,s.player.y,'#9cecff',18);return false}return o.x>-60});
+  s.items.forEach(o=>{ctx.save();ctx.translate(o.x,o.y);ctx.rotate(Math.sin(o.phase)*.08);circle(0,0,o.r,grad(-o.r,-o.r,o.r,o.r,'#aab9c8','#344c63'),'#e0efff',3);line(-o.r*.6,-o.r*.55,o.r*.55,o.r*.55,'#e9f5ff',3);ctx.restore()});
+  // stylized sliding penguin
+  ctx.save();ctx.translate(s.player.x,s.player.y);ctx.rotate(-.12);circle(0,0,24,'#f7fbff','#b8d9e8',3);circle(4,5,14,'#283c52');circle(12,-8,4,'#fff');circle(13,-8,2,'#142033');ctx.beginPath();ctx.moveTo(20,0);ctx.lineTo(34,6);ctx.lineTo(20,11);ctx.fillStyle='#ffad45';ctx.fill();line(-13,20,20,24,'#ffb64d',5);ctx.restore();
+  hud('DISTANCE  '+Math.floor(s.t*16)+' m','LIVES  '+s.lives);txt('DRAG UP / DOWN TO DODGE ROCKS',w/2,h-18,14,'#28627c','center');if(s.lives<=0)s.ended=true;
  }
  if(id==='dragon'){
   background('#162b38','#0c1728');for(let i=0;i<45;i++){let x=(i*173)%w,y=(i*97)%h;circle(x,y,1.5,'#ffffff55')}ctx.beginPath();ctx.moveTo(0,310);ctx.bezierCurveTo(190,260,230,450,410,350);ctx.bezierCurveTo(570,260,590,180,760,245);ctx.strokeStyle='#a18a5d';ctx.lineWidth=54;ctx.stroke();ctx.strokeStyle='#e1c78a';ctx.lineWidth=3;ctx.stroke();let castleX=760,castleY=205;rect(castleX-45,castleY,95,110,grad(0,castleY,0,castleY+110,'#c5a878','#765a3c'),8);rect(castleX-55,castleY-20,25,50,'#b89b69');rect(castleX+20,castleY-20,25,50,'#b89b69');ctx.beginPath();ctx.moveTo(castleX-60,castleY-20);ctx.lineTo(castleX-42,castleY-48);ctx.lineTo(castleX-30,castleY-20);ctx.fillStyle='#b89b69';ctx.fill();ctx.beginPath();ctx.moveTo(castleX+15,castleY-20);ctx.lineTo(castleX+33,castleY-48);ctx.lineTo(castleX+48,castleY-20);ctx.fill();
@@ -207,31 +378,39 @@ function start(){
   hud('MATCHED  '+score,'TIME  '+Math.max(0,Math.ceil(s.time)));txt('20 UNIQUE HATS  •  MATCH EACH TO ITS NUMBERED HOLE',w/2,h-12,13,'#e9ddff','center');if(s.time<=0)s.ended=true;
  }
  if(id==='shark'){
-  background('#08728b','#032d50');for(let i=0;i<26;i++){let x=(i*137+Math.sin(s.t+i)*20)%w,y=(i*89+s.t*22)%h;circle(x,y,2+(i%3),'#b1f5ff66')}for(let i=0;i<6;i++){let x=(i*170+Math.sin(s.t*.6+i)*18)%w;line(x,0,x+35,h,'#a5f4ff12',2)}if(!s.rocks)s.rocks=[{x:180,y:180,r:48},{x:620,y:380,r:55},{x:400,y:90,r:42},{x:340,y:480,r:38}];s.rocks.forEach(r=>{circle(r.x,r.y,r.r,grad(r.x-r.r,r.y-r.r,r.x+r.r,r.y+r.r,'#498c85','#174b61'),'#79c9b6',3);circle(r.x-r.r*.25,r.y-r.r*.25,r.r*.35,'#a3e5cb22');circle(r.x,r.y,r.r+4,'#00000000','#24586a',5)});playerMove(220);let p=s.player,sh=s.shark||(s.shark={x:760,y:280});
-  const blocked=(a,b,r)=>{let vx=b.x-a.x,vy=b.y-a.y,wx=r.x-a.x,wy=r.y-a.y,t=Math.max(0,Math.min(1,(wx*vx+wy*vy)/(vx*vx+vy*vy||1))),dx=a.x+vx*t-r.x,dy=a.y+vy*t-r.y;return dx*dx+dy*dy<(r.r+4)*(r.r+4)};
-  let sightBlocked=s.rocks.some(r=>blocked(sh,p,r));let nearReef=s.rocks.some(r=>Math.hypot(r.x-p.x,r.y-p.y)<r.r+18);let hidden=sightBlocked&&nearReef;let smart=.32+Math.min(.8,s.t/75);if(!s.lastSeen)s.lastSeen={x:p.x,y:p.y};if(!sightBlocked){s.lastSeen={x:p.x,y:p.y};s.hasSight=true}else{s.hasSight=false}let target=s.hasSight?p:s.lastSeen;if(sightBlocked){let blocker=s.rocks.find(r=>blocked(sh,p,r));if(blocker){let best=null,bestCost=Infinity;for(let k=0;k<20;k++){let a=k*Math.PI*2/20,pt={x:blocker.x+Math.cos(a)*(blocker.r+34),y:blocker.y+Math.sin(a)*(blocker.r+34)},cost=Math.hypot(pt.x-sh.x,pt.y-sh.y)+Math.hypot(p.x-pt.x,p.y-pt.y);if(cost<bestCost){bestCost=cost;best=pt}}if(best&&Math.hypot(sh.x-best.x,sh.y-best.y)>22)target=best}}let ang=Math.atan2(target.y-sh.y,target.x-sh.x);let speed=145*smart;sh.x+=Math.cos(ang)*speed*dt;sh.y+=Math.sin(ang)*speed*dt;
-  // Reef edges are solid walls for both fish and shark; slide along the reef instead of passing through it.
-  for(let r of s.rocks){for(let who of [p,sh]){let dx=who.x-r.x,dy=who.y-r.y,d=Math.hypot(dx,dy)||1,min=r.r+19;if(d<min){who.x=r.x+dx/d*min;who.y=r.y+dy/d*min}}}// sleek shark silhouette, with dorsal fin, tail, gill marks and shaded body
-  ctx.save();ctx.translate(sh.x,sh.y);let facing=p.x>=sh.x?1:-1;ctx.scale(facing,1);let sg=grad(-55,-24,55,30,'#b9cbd3','#405d70');ctx.fillStyle=sg;ctx.strokeStyle='#d6e6eb';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-52,0);ctx.quadraticCurveTo(-30,-28,12,-22);ctx.quadraticCurveTo(43,-16,53,0);ctx.quadraticCurveTo(26,25,-15,20);ctx.quadraticCurveTo(-40,18,-52,0);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-5,-17);ctx.lineTo(8,-49);ctx.lineTo(22,-15);ctx.closePath();ctx.fillStyle='#607f91';ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-48,0);ctx.lineTo(-70,-25);ctx.lineTo(-64,0);ctx.lineTo(-70,25);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-8,18);ctx.lineTo(3,36);ctx.lineTo(14,19);ctx.fillStyle='#526f82';ctx.fill();for(let gi=0;gi<3;gi++)line(17+gi*7,-7,13+gi*7,10,'#30495a',2);circle(34,-7,4,'#fff');circle(35,-7,2,'#142333');ctx.restore();circle(p.x,p.y,15,hidden?'#a8f4d0':'#ffd36e','#fff',2);circle(p.x+7,p.y-4,3,'#183348');ctx.beginPath();ctx.moveTo(p.x+12,p.y);ctx.lineTo(p.x+25,p.y+7);ctx.lineTo(p.x+12,p.y+10);ctx.fillStyle='#ff9b56';ctx.fill();hud('SURVIVED  '+Math.floor(s.t)+'s',s.hasSight?'SPOTTED':hidden?'HIDDEN':'OUT OF SIGHT');txt('HIDE BEHIND REEFS TO BREAK THE SHARK’S SIGHT',w/2,h-17,13,'#d6faff','center');if(Math.hypot(p.x-sh.x,p.y-sh.y)<39)s.ended=true;
+  background('#08728b','#032d50');for(let i=0;i<26;i++){let x=(i*137+Math.sin(s.t+i)*20)%w,y=(i*89+s.t*22)%h;circle(x,y,2+(i%3),'#b1f5ff66')}for(let i=0;i<6;i++){let x=(i*170+Math.sin(s.t*.6+i)*18)%w;line(x,0,x+35,h,'#a5f4ff12',2)}if(!s.rocks)s.rocks=[{x:180,y:180,r:48},{x:620,y:380,r:55},{x:400,y:90,r:42},{x:340,y:480,r:38}];s.rocks.forEach(r=>{circle(r.x,r.y,r.r,grad(r.x-r.r,r.y-r.r,r.x+r.r,r.y+r.r,'#498c85','#174b61'),'#79c9b6',3);circle(r.x-r.r*.25,r.y-r.r*.25,r.r*.35,'#a3e5cb22')});playerMove(220);let p=s.player,sh=s.shark||(s.shark={x:760,y:280});let nearest=s.rocks.map(r=>Math.hypot(r.x-p.x,r.y-p.y)-r.r).sort((a,b)=>a-b)[0];let hidden=nearest<12;let smart=.28+Math.min(.65,s.t/85);if(!hidden||s.t>35){let ang=Math.atan2(p.y-sh.y,p.x-sh.x);sh.x+=Math.cos(ang)*150*smart*dt;sh.y+=Math.sin(ang)*150*smart*dt}// sleek shark silhouette, with dorsal fin, tail, gill marks and shaded body
+  ctx.save();ctx.translate(sh.x,sh.y);let facing=p.x>=sh.x?1:-1;ctx.scale(facing,1);let sg=grad(-55,-24,55,30,'#b9cbd3','#405d70');ctx.fillStyle=sg;ctx.strokeStyle='#d6e6eb';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-52,0);ctx.quadraticCurveTo(-30,-28,12,-22);ctx.quadraticCurveTo(43,-16,53,0);ctx.quadraticCurveTo(26,25,-15,20);ctx.quadraticCurveTo(-40,18,-52,0);ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-5,-17);ctx.lineTo(8,-49);ctx.lineTo(22,-15);ctx.closePath();ctx.fillStyle='#607f91';ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-48,0);ctx.lineTo(-70,-25);ctx.lineTo(-64,0);ctx.lineTo(-70,25);ctx.closePath();ctx.fill();ctx.stroke();ctx.beginPath();ctx.moveTo(-8,18);ctx.lineTo(3,36);ctx.lineTo(14,19);ctx.fillStyle='#526f82';ctx.fill();for(let gi=0;gi<3;gi++)line(17+gi*7,-7,13+gi*7,10,'#30495a',2);circle(34,-7,4,'#fff');circle(35,-7,2,'#142333');ctx.restore();circle(p.x,p.y,15,hidden?'#a8f4d0':'#ffd36e','#fff',2);circle(p.x+7,p.y-4,3,'#183348');ctx.beginPath();ctx.moveTo(p.x+12,p.y);ctx.lineTo(p.x+25,p.y+7);ctx.lineTo(p.x+12,p.y+10);ctx.fillStyle='#ff9b56';ctx.fill();hud('SURVIVED  '+Math.floor(s.t)+'s',hidden?'HIDDEN':'EXPOSED');txt('HIDE BEHIND REEFS TO BREAK THE SHARK’S SIGHT',w/2,h-17,13,'#d6faff','center');if(Math.hypot(p.x-sh.x,p.y-sh.y)<39)s.ended=true;
  }
  drawParticles(dt);
  if(s.ended){rect(0,0,w,h,'#020817a8');panel(180,220,480,150);txt(id==='shark'?'YOU WERE CAUGHT':id==='dragon'?'THE KINGDOM HAS FALLEN':id==='catch'?'TIME IS UP':id==='penguin'?'SLIDE OVER':'ROUND COMPLETE',w/2,280,30,'#fff','center');txt('FINAL SCORE  '+Math.floor(score||s.t),w/2,325,19,'#b9eaff','center');txt('PRESS RUN PREVIEW TO PLAY AGAIN',w/2,350,13,'#a9bad0','center')}
  if(!s.ended)raf=requestAnimationFrame(frame);
  }
- let dragPointerId=null;function canvasPoint(e){let r=c.getBoundingClientRect();return{x:Math.max(0,Math.min(w,(e.clientX-r.left)*w/r.width)),y:Math.max(0,Math.min(h,(e.clientY-r.top)*h/r.height))}}screen.onpointerdown=e=>{if(!gameState)return;let pt=canvasPoint(e);pointer={...pt,active:true,down:true};if(gameState.id==='hat')gameState.click=pt;dragPointerId=e.pointerId;try{screen.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault()};screen.onpointermove=e=>{if(!gameState)return;let pt=canvasPoint(e);pointer.x=pt.x;pointer.y=pt.y;if(e.pointerType==='mouse'||dragPointerId===e.pointerId)pointer.active=true};screen.onpointerup=e=>{if(dragPointerId===e.pointerId)dragPointerId=null;pointer.down=false};screen.onpointercancel=screen.onpointerup;
- setupTouchControls();document.getElementById('status').textContent=selected.how;document.getElementById('dot').className='dot ok';output.textContent='Enhanced game preview running. Mouse movement and direct touch-drag steer the games.';raf=requestAnimationFrame(frame);
+ let dragPenguin=false,dragPointerId=null;function canvasPoint(e){let r=c.getBoundingClientRect();return{x:Math.max(0,Math.min(w,(e.clientX-r.left)*w/r.width)),y:Math.max(0,Math.min(h,(e.clientY-r.top)*h/r.height))}}screen.onpointerdown=e=>{if(!gameState)return;let pt=canvasPoint(e);if(gameState.id==='hat'){gameState.click=pt;e.preventDefault();return}if(gameState.id==='penguin'){dragPenguin=true;dragPointerId=e.pointerId;gameState.player.y=pt.y;screen.setPointerCapture?.(e.pointerId);e.preventDefault()}};window.onpointermove=e=>{if(!gameState||gameState.id!=='penguin'||!dragPenguin||e.pointerId!==dragPointerId)return;gameState.player.y=canvasPoint(e).y;e.preventDefault()};function endPenguinDrag(e){if(dragPointerId!==null&&e.pointerId!==undefined&&e.pointerId!==dragPointerId)return;dragPenguin=false;dragPointerId=null}window.onpointerup=endPenguinDrag;window.onpointercancel=endPenguinDrag;
+ setupTouchControls();document.getElementById('status').textContent=selected.how;document.getElementById('dot').className='dot ok';output.textContent='Enhanced game preview running. Use touch controls on mobile or keyboard on desktop.';raf=requestAnimationFrame(frame);
 }
-function setupTouchControls(){let el=document.getElementById('controls');el.innerHTML='';el.style.display='none'}
+function setupTouchControls(){let el=document.getElementById('controls');el.innerHTML='';if(selected?.id==='penguin'){el.style.display='none';return}el.style.display='flex';let layout=[['◀','a'],['▲','w'],['▼','s'],['▶','d']];layout.forEach(([label,key])=>{let b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-label','Move '+key);let down=e=>{e.preventDefault();keys[key]=true};let up=e=>{e.preventDefault();keys[key]=false};b.addEventListener('pointerdown',down);['pointerup','pointercancel','pointerleave'].forEach(ev=>b.addEventListener(ev,up));el.appendChild(b)});let hint=document.createElement('span');hint.style.cssText='width:100%;text-align:center;color:#9ba8c2;font-size:11px';hint.textContent=selected?.id==='hat'?'Tap a hat, then its matching numbered hole.':'Touch and hold the arrows to move.';el.appendChild(hint)}
 // Project resource dashboard: local project resources, independent of the preview runtime.
-const projectResources={variables:[],extensions:[],images:[],sounds:[]};
-function renderResources(){const v=document.getElementById('varlist'),e=document.getElementById('extlist'),im=document.getElementById('imglist'),so=document.getElementById('sndlist');v.innerHTML='';e.innerHTML='';im.innerHTML='';so.innerHTML='';projectResources.variables.forEach((o,i)=>{let row=document.createElement('div');row.className='dashitem';let label=document.createElement('span');label.textContent=o.name+' = '+o.value;let del=document.createElement('button');del.textContent='Remove';del.onclick=()=>{projectResources.variables.splice(i,1);renderResources()};row.append(label,del);v.append(row)});projectResources.extensions.forEach((o,i)=>{let row=document.createElement('div');row.className='dashitem';let label=document.createElement('span');label.textContent=o.name+(o.code?' • has content':'');let del=document.createElement('button');del.textContent='Remove';del.onclick=()=>{projectResources.extensions.splice(i,1);renderResources()};row.append(label,del);e.append(row)});projectResources.sounds.forEach((o,i)=>{let row=document.createElement('div');row.className='dashitem';let label=document.createElement('span');label.textContent=o.name;let play=document.createElement('button');play.textContent='Play';play.onclick=()=>{let a=new Audio(o.url);a.play()};let del=document.createElement('button');del.textContent='Remove';del.onclick=()=>{projectResources.sounds.splice(i,1);renderResources()};row.append(label,play,del);so.append(row)});
- projectResources.images.forEach((o,i)=>{let wrap=document.createElement('div');wrap.style.cssText='display:flex;flex-direction:column;gap:4px;align-items:center';let img=document.createElement('img');img.src=o.url;img.alt=o.name;let del=document.createElement('button');del.className='btn';del.textContent='×';del.title='Remove '+o.name;del.onclick=()=>{projectResources.images.splice(i,1);renderResources()};wrap.append(img,del);im.append(wrap)})}
+const projectResources={variables:[],extensions:[],images:[]};
+function renderResources(){const v=document.getElementById('varlist'),e=document.getElementById('extlist'),im=document.getElementById('imglist');v.innerHTML='';e.innerHTML='';im.innerHTML='';projectResources.variables.forEach((o,i)=>{let row=document.createElement('div');row.className='dashitem';let label=document.createElement('span');label.textContent=o.name+' = '+o.value;let del=document.createElement('button');del.textContent='Remove';del.onclick=()=>{projectResources.variables.splice(i,1);renderResources()};row.append(label,del);v.append(row)});projectResources.extensions.forEach((o,i)=>{let row=document.createElement('div');row.className='dashitem';let label=document.createElement('span');label.textContent=o.name+(o.code?' • has content':'');let del=document.createElement('button');del.textContent='Remove';del.onclick=()=>{projectResources.extensions.splice(i,1);renderResources()};row.append(label,del);e.append(row)});projectResources.images.forEach((o,i)=>{let wrap=document.createElement('div');wrap.style.cssText='display:flex;flex-direction:column;gap:4px;align-items:center';let img=document.createElement('img');img.src=o.url;img.alt=o.name;let del=document.createElement('button');del.className='btn';del.textContent='×';del.title='Remove '+o.name;del.onclick=()=>{projectResources.images.splice(i,1);renderResources()};wrap.append(img,del);im.append(wrap)})}
 document.getElementById('addvar').onclick=()=>{let n=document.getElementById('varname'),v=document.getElementById('varvalue');if(!n.value.trim())return;projectResources.variables.push({name:n.value.trim(),value:v.value});n.value='';v.value='';renderResources()};
 document.getElementById('addext').onclick=()=>{let n=document.getElementById('extname'),c=document.getElementById('extcode');if(!n.value.trim())return;projectResources.extensions.push({name:n.value.trim(),code:c.value});n.value='';c.value='';renderResources()};
 document.getElementById('extfile').addEventListener('change',e=>{let file=e.target.files?.[0];if(!file)return;let reader=new FileReader();reader.onload=()=>{projectResources.extensions.push({name:file.name,code:String(reader.result||'')});renderResources()};reader.readAsText(file);e.target.value=''});
 document.getElementById('imgfiles').addEventListener('change',e=>{Array.from(e.target.files||[]).forEach(file=>{if(!file.type.startsWith('image/'))return;let reader=new FileReader();reader.onload=()=>{projectResources.images.push({name:file.name,url:reader.result});renderResources()};reader.readAsDataURL(file)});e.target.value=''});
-document.getElementById('sndfiles').addEventListener('change',e=>{Array.from(e.target.files||[]).forEach(file=>{if(!file.type.startsWith('audio/'))return;let reader=new FileReader();reader.onload=()=>{projectResources.sounds.push({name:file.name,url:reader.result});renderResources()};reader.readAsDataURL(file)});e.target.value=''});
-function playProjectSound(kind){let match=projectResources.sounds.find(o=>o.name.toLowerCase().includes(kind.toLowerCase())||(kind==='ref whistle'&&/whistle|ref/i.test(o.name))||(kind==='cheer'&&/crowd|cheer/i.test(o.name))||(kind==='kick'&&/kick|ball/i.test(o.name)));if(match){let a=new Audio(match.url);a.volume=.85;a.play().catch(()=>{});return}try{let ac=playProjectSound.ac||(playProjectSound.ac=new(window.AudioContext||window.webkitAudioContext)()),o=ac.createOscillator(),g=ac.createGain();o.type=kind==='ref whistle'?'sine':'triangle';o.frequency.value=kind==='kick'?105:kind==='ref whistle'?1750:660;g.gain.setValueAtTime(.001,ac.currentTime);g.gain.exponentialRampToValueAtTime(kind==='kick'?.22:.1,ac.currentTime+.015);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+(kind==='kick'?.12:.35));o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.4)}catch(_){}}
+
+const songbirdCommands=[
+['Events & flow','||when started:','Runs when the project starts.'],['Events & flow','||when stopped:','Runs when the project stops.'],['Events & flow','||when paused:','Runs when the project is paused.'],['Events & flow','||when resumed:','Runs when the project resumes.'],['Events & flow','||when event (s) sent:','Runs when the named event is broadcast.'],['Events & flow','||when <con>:','Runs when the condition becomes true.'],['Events & flow','send(s)','Broadcast an event.'],['Events & flow','send.wait(s)','Broadcast an event and wait for its triggered scripts to finish.'],['Events & flow','specificsend(s,id)','Send an event only to the specified IDs.'],['Events & flow','specificsend.wait(s,id)','Targeted event send; wait for triggered scripts to finish.'],['Events & flow','wait(t)','Wait for t seconds.'],['Events & flow','wait until <con>','Wait until a condition becomes true.'],['Events & flow','wait(t) until <con>','Continue when the timer expires OR the condition becomes true.'],['Events & flow','if <con> { } / else { }','Conditional branching.'],['Events & flow','while <con> { }','Repeat while a condition is true.'],['Events & flow','repeat (n) { }','Repeat a fixed number of times.'],['Events & flow','forever { }','Repeat continuously.'],['Events & flow','forever until <con> { }','Repeat until a condition becomes true.'],['Events & flow','repeat (n) until <con> { }','Repeat with a count and stopping condition.'],['Events & flow','abort','Abort the active loop.'],['Events & flow','abort.section||','Abort the current loop section.'],['Events & flow','abort.all||','Abort all active loops.'],
+['Objects & movement','addobj(id,properties)','Create an object. `nn` chooses the smallest available integer ID.'],['Objects & movement','create.copy(parent,child)','Create an independent copy at the parent’s current position.'],['Objects & movement','delete.copy(id)','Delete a copy.'],['Objects & movement','delete.copyall','Delete all copies.'],['Objects & movement','group([ids],id)','Group objects so the group behaves as one ID.'],['Objects & movement','ungroup(id)','Ungroup a group.'],['Objects & movement','move(id,x,y)','Set an object’s absolute position.'],['Objects & movement','move.change(id,x,y)','Move an object by a relative amount.'],['Objects & movement','move.glide(id,x,y,t)','Glide to an absolute position over t seconds.'],['Objects & movement','move.changeglide(id,x,y,t)','Glide by a relative amount.'],['Objects & movement','singlemove(id,x/y,value)','Set one absolute coordinate.'],['Objects & movement','singlemove.change(id,x/y,value)','Change one coordinate; Rx/Ry are relative axes.'],['Objects & movement','goto(id,obj)','Move toward another object.'],['Objects & movement','turn(id,degrees)','Set direction.'],['Objects & movement','turn.change(id,degrees)','Change direction.'],['Objects & movement','point(id1,id2)','Point one object toward another.'],['Objects & movement','reflect(id,x/y)','Reflect direction across an axis.'],['Objects & movement','distance.from(sub,obj)','Return distance between objects or coordinates.'],['Objects & movement','[inval.x(id)] / [inval.y(id)] / [inval.d(id)]','Read an object’s x, y, or direction.'],['Objects & movement','setcheckpoint(cn)','Save a checkpoint.'],['Objects & movement','goto.checkpoint(id,name)','Move an object to a checkpoint.'],
+['Appearance & text','size(id,value)','Set scale; 1 means normal size.'],['Appearance & text','size.change(id,percent)','Change size by a percentage.'],['Appearance & text','layer(id,value)','Set layer.'],['Appearance & text','layer.change(id,value)','Change layer.'],['Appearance & text','layer.front(id) / layer.back(id)','Move to front or back.'],['Appearance & text','show(id) / hide(id)','Show or hide an object.'],['Appearance & text','opacity(id,percent)','Set opacity.'],['Appearance & text','opacity.change(id,points)','Change opacity by percentage points.'],['Appearance & text','color(id,value) / color.change(id,degrees)','Set color or shift its hue.'],['Appearance & text','brightness(id,value) / brightness.change(id,value)','Set or change brightness.'],['Appearance & text','saturation(id,value) / saturation.change(id,value)','Set or change saturation.'],['Appearance & text','blur(id,value) / blur.change(id,value)','Set or change blur.'],['Appearance & text','pixel(id,value) / pixel.change(id,value)','Set or change pixelation.'],['Appearance & text','tint(id,color)','Apply a tint.'],['Appearance & text','write(id,text)','Show a text bubble.'],['Appearance & text','write.temp(id,text,t)','Show a temporary text bubble.'],['Appearance & text','stop.text(id) / stop.text.all','Stop one or all text bubbles.'],['Appearance & text','typeface(id,font) / font(id,weight)','Set typeface or font weight.'],['Appearance & text','colortype(id,color) / colorstroke(id,color)','Set text fill or stroke color.'],['Appearance & text','stroketype(id,type,value)','Set text stroke style.'],['Appearance & text','reset.special(id)','Reset special visual effects.'],['Appearance & text','Shapeop(modify,id,newprop)','Modify any property of an existing object.'],['Appearance & text','Shapeop(mergeshapes,function,newid,shapelist,mainshape)','Merge shapes using a supported shape operation.'],['Appearance & text','addtxt(id,text,prop) / removetxt(id)','Add or remove document text.'],['Appearance & text','setbgstyle(prop) / resetbg','Set or reset background styling.'],['Appearance & text','settxtstyle(prop) / resettxt','Set or reset document text styling.'],['Appearance & text','imgadd(id,prop) / imgremove(id)','Add or remove an image resource.'],
+['Variables & lists','setvar(name,value)','Set a global variable.'],['Variables & lists','changevar(name,value)','Change a global variable.'],['Variables & lists','[var(name)]','Read a global variable.'],['Variables & lists','setlocvar(name,value) / changelocvar(name,value)','Set or change a local variable.'],['Variables & lists','[lvar]','Read a local variable.'],['Variables & lists','additem(item,list,position)','Insert an item; `nn` appends at the end.'],['Variables & lists','remove(item,list) / removeall(list)','Remove one item or clear a list.'],['Variables & lists','[itemoflist(n)]','Read the nth list item.'],['Variables & lists','[iteminstances(item,list)]','Find positions of an item in a list.'],['Variables & lists','<containinlist(item,list)>','Check whether a list contains an item.'],['Variables & lists','[instancecountlist(item,list)]','Count occurrences in a list.'],['Variables & lists','replaceitem(old,new,list)','Replace a list item by its position.'],['Variables & lists','sortlist(a/d,list) / reverselist(list)','Sort ascending/descending or reverse.'],['Variables & lists','scramblelist(list)','Randomly reorder a list.'],['Variables & lists','[join(list,separator)]','Join list items into a string.'],
+['Math','[a+b] [a-b] [a*b] [a/b] [a^b]','Arithmetic and exponentiation.'],['Math','[sqrt(a)] [cbrt(a)] [nthroot(n,a)]','Square, cube, and nth roots.'],['Math','[log(a)] [ln(a)] [logn(base,a)]','Logarithms.'],['Math','[round(a,b)] [floor(a,b)] [ceil(a,b)]','Round down/up/to nearest multiple of b.'],['Math','[sin(a)] [cos(a)] [tan(a)] and inverse trig','Trigonometry; angle suffix r means radians.'],['Math','[mod(a,b)] [sign(a)] [a!]','Modulo, sign, and factorial.'],['Math','[sum(v=a,b,f)] [prod(v=a,b,f)] [int(a,b,f)]','Summation, product, and integration.'],['Math','[fullformula(formula)]','Evaluate or symbolically simplify a formula.'],['Math','[solution(formula,equation,variable)]','Solve an equation for a variable.'],['Math','e / gr / pi','Built-in mathematical constants; complex numbers are supported.'],
+['Text & data','upper(text) / lower(text)','Change letter case.'],['Text & data','[unicodefor(character)] / [unicodeat(codepoint)]','Convert between characters and Unicode values.'],['Text & data','[letter(n,text)]','Get the nth character (1-indexed).'],['Text & data','<contains(part,text)?>','Check whether text contains a substring.'],['Text & data','[instance(part,text)] / [countinstance(part,text)]','Find occurrence positions or count.'],['Text & data','[scramble(text)] / [ascend(text)] / [descend(text)]','Shuffle or sort characters.'],['Text & data','[reverse(text)] / [replace(old,new,text)] / [remove(part,text)]','Reverse, replace, or remove text.'],['Text & data','to.objecto([list])','Serialize a Songbird list into Objecto text.'],['Text & data','[current.timestamp] / [current.ms]','Read current timestamp or milliseconds.'],['Text & data','[current.s] [current.min] [current.h] [current.d]','Read current time units.'],['Text & data','[current.dw] [current.w] [current.mo] [current.y]','Read weekday, week, month, and year.'],['Text & data','[current.tz] / <dst?>','Read timezone offset or daylight-saving status.'],['Text & data','[current.country] [current.subdivision]','Read GPS-derived country/subdivision.'],['Text & data','[current.lat] [current.lon]','Read GPS latitude and longitude.'],
+['Utilities & sensing','<(id) touching (obj)?>','Check object-to-object contact.'],['Utilities & sensing','<(id) touching color (color)?>','Check contact with a color.'],['Utilities & sensing','<mouse down?> / <mouse up?>','Check mouse button state.'],['Utilities & sensing','<shown?> / <specialized?>','Check object visibility or special state.'],['Utilities & sensing','[gval.mx] / [gval.my]','Read pointer x/y.'],['Utilities & sensing','[gval.ds2k] / <currently.online?>','Read the documented global value or online status.'],['Utilities & sensing','tooltip(id,tooltipId,text) / ttaction(tooltipId,action)','Create and configure a tooltip.'],['Utilities & sensing','log(caption) / warn(caption) / error(caption)','Write diagnostic messages.'],['Utilities & sensing','breakpoint','Pause at a debugging breakpoint.'],['Utilities & sensing','timer(name) / stoptimer(name)','Start or stop a named timer.'],['Utilities & sensing','setlookfor(id,idto,n) / nextlook(id) / previouslook(id)','Configure and cycle looks.'],['Utilities & sensing','settolook(id,n)','Set an object to a specific look.'],
+['Extensions & files','loadext(extension)','Load an extension; extensions may depend on other extensions.'],['Extensions & files','linkfetch(seconds,link)','Fetch linked data synchronously, one request at a time.'],['Extensions & files','definecustomcolor(name,definition)','Define a named custom color.'],['Extensions & files','removecustomcolor(name)','Remove a custom color definition.'],['Extensions & files','colortodec(color) / dectocolor(number)','Convert color to decimal or decimal to color.']
+];
+const commandResults=document.getElementById('commandresults'),commandSearch=document.getElementById('commandsearch'),commandCategory=document.getElementById('commandcategory');
+function renderCommandList(){let q=commandSearch.value.trim().toLowerCase(),cat=commandCategory.value;let rows=songbirdCommands.filter(r=>(cat==='all'||r[0]===cat)&&(!q||r.join(' ').toLowerCase().includes(q)));commandResults.innerHTML='';rows.forEach(r=>{let el=document.createElement('div');el.className='commanditem';let c=document.createElement('code');c.textContent=r[1];let d=document.createElement('span');d.textContent=r[0]+' · '+r[2];el.append(c,d);commandResults.append(el)});document.getElementById('commandcount').textContent=rows.length+' / '+songbirdCommands.length+' entries';if(!rows.length)commandResults.textContent='No matching commands. Try another search.'}
+commandSearch.addEventListener('input',renderCommandList);commandCategory.addEventListener('change',renderCommandList);renderCommandList();
+
 select('football');
 </script>
 </body>
